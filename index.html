@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Professional portfolio of Rohith B, a full stack developer."
+    />
+    <title>Rohith B | Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Rohith B home">
+        <span>R</span><span>B</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="github-link" href="https://github.com/rohithb246" target="_blank" rel="noreferrer">
+        GitHub
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <canvas id="hero-canvas" aria-label="Animated 3D developer scene"></canvas>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Full Stack Developer</p>
+          <h1>Rohith B</h1>
+          <p class="hero-text">
+            I design and build modern web applications with clean interfaces,
+            strong backend foundations, and a production-ready mindset.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">
+              <span aria-hidden="true">↗</span>
+              View Work
+            </a>
+            <a
+              class="button secondary"
+              href="https://github.com/rohithb246"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span aria-hidden="true">{ }</span>
+              GitHub Profile
+            </a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Developer summary">
+          <p>Available for</p>
+          <strong>Frontend, backend, APIs, dashboards, and portfolio-ready apps.</strong>
+          <span>github.com/rohithb246</span>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-kicker">About</div>
+        <div class="split-layout">
+          <h2>Building digital products that feel sharp, fast, and dependable.</h2>
+          <div class="body-copy">
+            <p>
+              I am Rohith B, a full stack developer focused on creating useful web
+              applications from end to end. I work across responsive UI, backend
+              logic, APIs, databases, and deployment-ready structure.
+            </p>
+            <p>
+              My goal is simple: write code that is easy to use, easy to maintain,
+              and strong enough for real users.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section metrics-section" aria-label="Highlights">
+        <div class="metric">
+          <strong>Full Stack</strong>
+          <span>Frontend + Backend</span>
+        </div>
+        <div class="metric">
+          <strong>Clean UI</strong>
+          <span>Responsive, accessible layouts</span>
+        </div>
+        <div class="metric">
+          <strong>API Ready</strong>
+          <span>REST services and database flow</span>
+        </div>
+        <div class="metric">
+          <strong>GitHub</strong>
+          <span>rohithb246</span>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-kicker">Skills</div>
+        <div class="split-layout">
+          <h2>Technology stack for complete web experiences.</h2>
+          <div class="skill-columns">
+            <div>
+              <h3>Frontend</h3>
+              <p>HTML, CSS, JavaScript, React, responsive design, UI polish</p>
+            </div>
+            <div>
+              <h3>Backend</h3>
+              <p>Node.js, Express, REST APIs, authentication, server structure</p>
+            </div>
+            <div>
+              <h3>Database</h3>
+              <p>MongoDB, SQL basics, schema design, data-driven workflows</p>
+            </div>
+            <div>
+              <h3>Tools</h3>
+              <p>Git, GitHub, deployment, debugging, clean project organization</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-kicker">Selected Work</div>
+        <div class="work-heading">
+          <h2>Project directions that show full stack range.</h2>
+          <a href="https://github.com/rohithb246" target="_blank" rel="noreferrer">
+            Visit GitHub
+          </a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span>01</span>
+            <h3>Developer Portfolio</h3>
+            <p>
+              Professional personal website with animated 3D hero, polished
+              sections, and direct GitHub profile access.
+            </p>
+          </article>
+          <article class="project-card">
+            <span>02</span>
+            <h3>Full Stack Dashboard</h3>
+            <p>
+              Dashboard-style application concept with authentication, data views,
+              filters, and API-backed user workflows.
+            </p>
+          </article>
+          <article class="project-card">
+            <span>03</span>
+            <h3>API Service</h3>
+            <p>
+              Backend service foundation for routes, validation, database models,
+              and deployment-ready project structure.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <div class="section-kicker">Contact</div>
+          <h2>Ready to build a professional web product.</h2>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:rohith@example.com">rohith246@gmail.com</a>
+          <a href="https://github.com/rohithb246" target="_blank" rel="noreferrer">
+            github.com/rohithb246
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Rohith B. Full Stack Developer.</p>
+    </footer>
+  </body>
+</html>
